@@ -1,0 +1,39 @@
+{
+  "name": "pi-vercel-token-pass-filter",
+  "version": "0.1.0",
+  "description": "Pi extension: filters Vercel AI Gateway models to the ones a token-pass key can call, with thinking effort levels derived from the gateway catalog.",
+  "license": "MIT",
+  "author": "404Mayank",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/404Mayank/pi-vercel-token-pass-filter.git"
+  },
+  "homepage": "https://github.com/404Mayank/pi-vercel-token-pass-filter#readme",
+  "bugs": {
+    "url": "https://github.com/404Mayank/pi-vercel-token-pass-filter/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "vercel",
+    "ai-gateway",
+    "token-pass",
+    "models",
+    "reasoning"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/vercel-token-pass-filter.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*"
+  }
+}
