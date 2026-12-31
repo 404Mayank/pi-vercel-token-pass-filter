@@ -1,13 +1,11 @@
 # pi-vercel-token-pass-filter
 
-**Only see the Vercel AI Gateway models your key can use.**
+**Only see the Vercel AI Gateway models your Token Pass key can use.**
 
 [![Tested on Pi 1.12.0](https://img.shields.io/badge/Pi-tested_on_1.12.0-6b4eff)](https://pi.dev)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-A [Pi](https://pi.dev) extension for Vercel AI Gateway, made mainly for keys restricted to Token Pass. Pi lists all of the gateway's chat models, more than 300, but a Token Pass key can only call a few of them (9 on mine), and the rest fail when you send a message. This extension asks the gateway which models your key can use and shows only those in `/model`.
-
-**Using a normal key?** It works too. Almost nothing gets hidden (330 of 331 models stayed on the key I tested), but you still get the gateway's current model list and the right thinking levels.
+A [Pi](https://pi.dev) extension for Vercel AI Gateway keys restricted to Token Pass. Pi lists all of the gateway's chat models, more than 300, but a Token Pass key can only call a few of them (9 on mine), and the rest fail when you send a message. This extension asks the gateway which models your key can use and shows only those in `/model`.
 
 ## What it does
 
@@ -32,15 +30,16 @@ Then start Pi, or run `/reload` if it's already open, and pick a model with `/mo
 ## Requirements
 
 - **Pi.** Tested on 1.12.0. Other versions may work but are untested.
-- **A Vercel AI Gateway API key**, added with `/login` → Vercel AI Gateway or set as `AI_GATEWAY_API_KEY`.
+- **A Vercel AI Gateway key restricted to Token Pass**, added with `/login` → Vercel AI Gateway or set as `AI_GATEWAY_API_KEY`.
 
-To make a Token Pass key, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**.
+To make one, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**.
 
 ## Good to know
 
 - **Opening `/model` refreshes the list** if it's more than 4 hours old. Within those 4 hours you get the saved list, so very recent changes may not show yet. Starting Pi does the same, and changing your key refreshes it right away.
 - **If you see the full list again**, open `/model` while online. This happens after `pi update --models`, or if the list has never loaded. `pi --list-models` doesn't fetch the list itself.
 - **If a refresh fails**, you keep the last list that worked.
+- **Normal keys work too**, but there's little to filter: 330 of 331 models stayed on the one I tested.
 - **Chat models only.** The gateway's image and classifier models aren't available in Pi while this is installed.
 - **Prices can be off** for models that charge more for long contexts: Pi shows the base rate.
 
