@@ -1,7 +1,7 @@
 {
   "name": "pi-vercel-token-pass-filter",
   "version": "0.1.0",
-  "description": "Pi extension: filters Vercel AI Gateway models to the ones a token-pass key can call, with thinking effort levels derived from the gateway catalog.",
+  "description": "Pi extension that shows only the Vercel AI Gateway models your Token Pass key can use",
   "license": "MIT",
   "author": "404Mayank",
   "repository": {
