@@ -5,7 +5,9 @@
 [![Tested on Pi 1.12.0](https://img.shields.io/badge/Pi-tested_on_1.12.0-6b4eff)](https://pi.dev)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-A [Pi](https://pi.dev) extension for Vercel AI Gateway keys restricted to Token Pass. Pi lists all of the gateway's chat models, more than 300, but a Token Pass key can only call a few of them (9 on mine), and the rest fail when you send a message. This extension asks the gateway which models your key can use and shows only those in `/model`.
+A [Pi](https://pi.dev) extension for Vercel AI Gateway, made mainly for keys restricted to Token Pass. Pi lists all of the gateway's chat models, more than 300, but a Token Pass key can only call a few of them (9 on mine), and the rest fail when you send a message. This extension asks the gateway which models your key can use and shows only those in `/model`.
+
+**Using a normal key?** It works too. Almost nothing gets hidden (330 of 331 models stayed on the key I tested), but you still get the gateway's current model list and the right thinking levels.
 
 ## What it does
 
@@ -32,7 +34,7 @@ Then start Pi, or run `/reload` if it's already open, and pick a model with `/mo
 - **Pi.** Tested on 1.12.0. Other versions may work but are untested.
 - **A Vercel AI Gateway API key**, added with `/login` → Vercel AI Gateway or set as `AI_GATEWAY_API_KEY`.
 
-To make a Token Pass key, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**. Keys limited in other ways should work too, since the filter goes by what the gateway says the key can use.
+To make a Token Pass key, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**.
 
 ## Good to know
 
