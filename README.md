@@ -32,13 +32,13 @@ Then start Pi, or run `/reload` if it's already open, and pick a model with `/mo
 - **Pi.** Tested on 1.12.0. Other versions may work but are untested.
 - **A Vercel AI Gateway key restricted to Token Pass**, added with `/login` → Vercel AI Gateway or set as `AI_GATEWAY_API_KEY`.
 
-To make one, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**.
+To make one, go to **AI Gateway → API Keys → Create API Key → Advanced Configuration** in the Vercel dashboard and turn on **Restrict to Token Pass only**. Vercel's Token Pass CLI/setup flow turns this on automatically for the key it creates.
 
 ## Good to know
 
 - **Opening `/model` refreshes the list** if it's more than 4 hours old. Within those 4 hours you get the saved list, so very recent changes may not show yet. Starting Pi does the same, and changing your key refreshes it right away.
 - **If you see the full list again**, open `/model` while online. This happens after `pi update --models`, or if the list has never loaded. `pi --list-models` doesn't fetch the list itself.
-- **If a refresh fails**, you keep the last list that worked.
+- **If a refresh fails**, you keep the last list that worked. If your key just changed and the refresh fails, you get Pi's full list until a refresh succeeds.
 - **Normal keys work too**, but there's little to filter: 330 of 331 models stayed on the one I tested.
 - **Chat models only.** The gateway's image and classifier models aren't available in Pi while this is installed.
 - **Prices can be off** for models that charge more for long contexts: Pi shows the base rate.
