@@ -36,9 +36,9 @@ To make a Token Pass key, go to **AI Gateway → API Keys → Create API Key →
 
 ## Good to know
 
-- **The list is checked again every 4 hours**, when Pi is open, or right away if you change your key. To force a check, delete the `vercel-ai-gateway` entry in `~/.pi/agent/models-store.json` and restart Pi.
-- **If you see the full list again**, start Pi while online. This happens after `pi update --models`, or if the list has never loaded. `pi --list-models` doesn't fetch the list itself.
-- **If a check fails**, you keep the last list that worked.
+- **Opening `/model` refreshes the list** if it's more than 4 hours old. Within those 4 hours you get the saved list, so very recent changes may not show yet. Starting Pi does the same, and changing your key refreshes it right away.
+- **If you see the full list again**, open `/model` while online. This happens after `pi update --models`, or if the list has never loaded. `pi --list-models` doesn't fetch the list itself.
+- **If a refresh fails**, you keep the last list that worked.
 - **Chat models only.** The gateway's image and classifier models aren't available in Pi while this is installed.
 - **Prices can be off** for models that charge more for long contexts: Pi shows the base rate.
 
