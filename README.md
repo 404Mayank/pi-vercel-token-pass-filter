@@ -16,16 +16,16 @@ A [Pi](https://pi.dev) extension for Vercel AI Gateway keys restricted to Token 
 ## Install
 
 ```sh
-pi install git:github.com/404Mayank/pi-vercel-token-pass-filter
+pi install npm:pi-vercel-token-pass-filter
 ```
 
 Then start Pi, or run `/reload` if it's already open, and pick a model with `/model`. The full list can show for a moment the first time, until the filtered one has loaded.
 
-**Update:** `pi update git:github.com/404Mayank/pi-vercel-token-pass-filter`
+**Update:** `pi update npm:pi-vercel-token-pass-filter`
 
-**Uninstall:** `pi remove git:github.com/404Mayank/pi-vercel-token-pass-filter`
+**Uninstall:** `pi remove npm:pi-vercel-token-pass-filter`
 
-**Try it for one session** without installing: `pi -e git:github.com/404Mayank/pi-vercel-token-pass-filter`
+**Try it for one session** without installing: `pi -e npm:pi-vercel-token-pass-filter`
 
 ## Requirements
 
